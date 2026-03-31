@@ -1,0 +1,22 @@
+{
+  "name": "mote-registry",
+  "version": "0.1.0",
+  "description": "MCP server for the MOTE AI agent registry — discover machine-readable businesses",
+  "mcpName": "network.mote/mote-registry",
+  "main": "dist/index.js",
+  "bin": {
+    "mote-registry": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "keywords": ["mcp", "registry", "ai-agents", "merchants", "commerce"],
+  "license": "ISC",
+  "homepage": "https://mote.network",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/digikelly/mote.git",
+    "directory": "mcp"
+  }
+}
